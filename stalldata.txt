@@ -1,0 +1,17 @@
+JoziJuice-210@15.25
+MegaBurger-211@24.00
+VeggieKing-120@12.50
+BoKaapSpice-180@12. 50
+FruitFusion-150@15.00
+ChesaNyama-120@22.00
+MealForOne-299@35.00
+MzanziDairy-65@35.00
+BakeBliss-90@18.00
+MeatMaster-300@20.00
+HoneyHive-200@25.00
+BraaiMasters-75@28.00
+MaftownBakes-90@18.00
+TshwaneVeggies-55@10.00
+PotchEggs-140@3.50
+VaalFruit-160@8.00
+MasterSweets-70@12.00
