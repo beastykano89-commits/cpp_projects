@@ -108,7 +108,7 @@ double findBestDay(double *pEnergy, int count, int &refVal)
 
 int countSurplusDays(double *pEnergy, double *pUsed, int count)
 {
-    int countSurplus = 0;   // <-- the key fix
+    int countSurplus = 0;
     for (int k = 0; k < count; k++)
     {
         if (*(pEnergy + k) > *(pUsed + k))
